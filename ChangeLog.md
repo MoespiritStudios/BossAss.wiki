@@ -3,7 +3,7 @@
 ## BossAss 0.9.13β  
 TOWA Software released this Aug 16, 2020  
 - **Changelog**  
-*Changes since 0.9.11β*  
+*Changes since 0.9.12β*  
     - Fixed text issues in some story cards **(Thank you very much to the players who participated in the test)** .
     - Existing problems: We found that when the game is installed on an HDD device, the game may appear to be stuck when loading the story. We'll fix this in a later release.
 
