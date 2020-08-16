@@ -1,5 +1,13 @@
 # 更新说明（CHANGE LOG）
 
+## BossAss 0.9.14β  
+TOWA Software released this Aug 16, 2020  
+- **Changelog**  
+*Changes since 0.9.13β*  
+    - Fixes a random module error introduced in a previous version.
+    - Try to fix a loading problem found in the previous version.
+    - Some user interface issues are fixed.
+
 ## BossAss 0.9.13β  
 TOWA Software released this Aug 16, 2020  
 - **Changelog**  
